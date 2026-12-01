@@ -1,0 +1,4 @@
+com.example.myhome.test.app-androidTest-0 C:\AndroidProject\MyHomeSimple\app\build\generated\res\resValues\androidTest\debug
+com.example.myhome.test.app-mergeDebugAndroidTestResources-1 C:\AndroidProject\MyHomeSimple\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.myhome.test.app-mergeDebugAndroidTestResources-2 C:\AndroidProject\MyHomeSimple\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.myhome.test.app-debugAndroidTest-3 C:\AndroidProject\MyHomeSimple\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
